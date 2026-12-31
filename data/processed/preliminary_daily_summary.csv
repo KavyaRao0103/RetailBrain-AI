@@ -1,0 +1,29 @@
+report_id,report_date,store_id,report_status,reported_sales,report_received_at,source_file,notes,store_name,transaction_count,total_quantity,gross_sales,total_discount,transaction_net_sales,sales_difference
+R01S001,2026-11-02,S001,Received,270.0,2026-11-03T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,6.0,270.0,0.0,270.0,0.0
+R01S002,2026-11-02,S002,Received,360.0,2026-11-03T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,8.0,360.0,0.0,360.0,0.0
+R02S001,2026-11-03,S001,Received,360.0,2026-11-04T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,8.0,360.0,0.0,360.0,0.0
+R02S002,2026-11-03,S002,Received,180.0,2026-11-04T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,4.0,180.0,0.0,180.0,0.0
+R03S001,2026-11-04,S001,Received,252.0,2026-11-05T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,3.0,6.0,260.0,8.0,252.0,0.0
+R03S002,2026-11-04,S002,Received,270.0,2026-11-05T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,6.0,270.0,0.0,270.0,0.0
+R04S001,2026-11-05,S001,Received,270.0,2026-11-06T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,6.0,270.0,0.0,270.0,0.0
+R04S002,2026-11-05,S002,Received,520.0,2026-11-06T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,5.0,14.0,600.0,0.0,600.0,80.0
+R05S001,2026-11-06,S001,Received,360.0,2026-11-07T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,8.0,360.0,0.0,360.0,0.0
+R05S002,2026-11-06,S002,Received,0.0,2026-11-07T09:00:00,store_daily_register_export.csv,Confirmed zero sales,,0.0,0.0,0.0,0.0,0.0,0.0
+R06S001,2026-11-07,S001,Received,3480.0,2026-11-08T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,4.0,84.0,3680.0,200.0,3480.0,0.0
+R06S002,2026-11-07,S002,Received,270.0,2026-11-08T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,6.0,270.0,0.0,270.0,0.0
+R07S001,2026-11-08,S001,Received,270.0,2026-11-09T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,6.0,270.0,0.0,270.0,0.0
+R07S002,2026-11-08,S002,Received,360.0,2026-11-09T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,8.0,360.0,0.0,360.0,0.0
+R08S001,2026-11-09,S001,Received,360.0,2026-11-10T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,8.0,360.0,0.0,360.0,0.0
+R08S002,2026-11-09,S002,Received,180.0,2026-11-10T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,4.0,180.0,0.0,180.0,0.0
+R09S001,2026-11-10,S001,Missing,,,store_daily_register_export.csv,Not received by reporting deadline,FreshLoaf College Store,2.0,4.0,180.0,0.0,180.0,
+R09S002,2026-11-10,S002,Received,270.0,2026-11-11T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,6.0,270.0,0.0,270.0,0.0
+R10S001,2026-11-11,S001,Received,270.0,2026-11-12T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,6.0,270.0,0.0,270.0,0.0
+R10S002,2026-11-11,S002,Received,360.0,2026-11-12T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,8.0,360.0,0.0,360.0,0.0
+R11S001,2026-11-12,S001,Received,360.0,2026-11-13T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,8.0,360.0,0.0,360.0,0.0
+R11S002,2026-11-12,S002,Received,180.0,2026-11-13T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,4.0,180.0,0.0,180.0,0.0
+R12S001,2026-11-13,S001,Received,180.0,2026-11-14T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,4.0,180.0,0.0,180.0,0.0
+R12S002,2026-11-13,S002,Received,270.0,2026-11-14T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,6.0,270.0,0.0,270.0,0.0
+R13S001,2026-11-14,S001,Received,270.0,2026-11-15T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,6.0,270.0,0.0,270.0,0.0
+R13S002,2026-11-14,S002,Received,360.0,2026-11-15T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,8.0,360.0,0.0,360.0,0.0
+R14S001,2026-11-15,S001,Received,360.0,2026-11-16T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf College Store,2.0,8.0,360.0,0.0,360.0,0.0
+R14S002,2026-11-15,S002,Received,180.0,2026-11-16T09:00:00,store_daily_register_export.csv,Daily sales report received,FreshLoaf Family Store,2.0,4.0,180.0,0.0,180.0,0.0
